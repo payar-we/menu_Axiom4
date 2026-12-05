@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "axiomsafio_menu",
+  "version": "${version}",
+  "name": "Axiom Studio Menu",
+  "description": "Menu de navidad de Axiom Studio: fondo, botones, creditos, pantallas de carga, musica y servidor axiomsafio.mcsh.gg",
+  "authors": ["Palpiar", "Lukas", "Claude", "Alan"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["mx.axiomsafio.menu.AxiomMenuClient"]
+  },
+  "mixins": ["axiomsafio_menu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

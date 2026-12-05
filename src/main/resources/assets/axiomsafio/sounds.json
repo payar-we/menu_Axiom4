@@ -1,0 +1,7 @@
+{
+  "deck_the_halls": {
+    "sounds": [
+      { "name": "axiomsafio:deck_the_halls", "stream": true }
+    ]
+  }
+}
